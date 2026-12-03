@@ -46,3 +46,19 @@ Learned how Spring manages dependencies between classes and how `@Autowired` hel
 ---
 
 **Part of my Spring Boot Learning Journey.**
+
+Execution flow
+Main class
+
+
+ApplicationContext created
+
+
+Spring scans @Component
+
+
+Creates and manages Bean
+
+
+getBean() retrieves Bean
+
